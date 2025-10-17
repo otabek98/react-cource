@@ -1,0 +1,12 @@
+.btn{
+    width: 150px;
+    height: 40px;
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px;
+    outline: none;
+}
