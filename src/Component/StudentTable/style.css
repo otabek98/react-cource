@@ -1,0 +1,10 @@
+.search{
+    width: 400px;
+    height: 30px;
+    border-radius: 24px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 20px;
+}
