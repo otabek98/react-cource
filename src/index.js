@@ -1,12 +1,11 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-
-import ToDoList from "./Component/ToDoList";
+import Root from "./Components/Root";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
     <div>
-      <ToDoList />;
+      <Root />
     </div>
 
 )
